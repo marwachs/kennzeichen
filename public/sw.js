@@ -1,4 +1,4 @@
-const CACHE = "kennzeichen-v3";
+const CACHE = "kennzeichen-v4";
 const PRECACHE = [
   "./",
   "./index.html",

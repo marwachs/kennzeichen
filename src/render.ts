@@ -1,4 +1,5 @@
 import { huColorForYear } from "./hu";
+import { huMarkAngle, huMonthAngle, huYearRotation } from "./hu-sticker";
 import { suffixFor } from "./validation";
 import { wappenImage } from "./wappen";
 import type { PlateInput, PlateStyle } from "./types";
@@ -194,12 +195,6 @@ function drawEuBand(
   ctx.fillText("D", cx, y + h * 0.78);
 }
 
-function monthAngle(printedMonth: number, dueMonth: number): number {
-  // Printed sticker has 12 at the top and 1 to the right. The due month is rotated to the top.
-  const steps = (printedMonth - dueMonth + 12) % 12;
-  return -Math.PI / 2 + (steps * Math.PI) / 6;
-}
-
 function drawHuPlakette(
   ctx: CanvasRenderingContext2D,
   cx: number,
@@ -214,10 +209,9 @@ function drawHuPlakette(
   // 4 mm month digits, 5 mm year digits.
   const line = Math.max(1, R * (0.7 / 17.5));
   const tick = R * (3 / 17.5);
-  const innerR = R * (6.15 / 17.5);
-  // Black rim stays outside the month digits so 11, 12 and 1 remain readable.
-  const outerBand = R * 0.86;
-  const numberR = R * 0.655;
+  const innerR = R * (6.2 / 17.5);
+  const numberR = R * 0.68;
+  const mark = huMarkAngle(month);
 
   ctx.save();
   ctx.beginPath();
@@ -225,29 +219,25 @@ function drawHuPlakette(
   ctx.fillStyle = color.fill;
   ctx.fill();
 
-  // Black fields sit on the printed 11-12-1 sector and move with the sticker.
-  const mark = monthAngle(12, month);
-  const sector = Math.PI / 3;
+  // Outer black rim on the printed 11-12-1 sector, outside the month digits.
+  const rimInner = R * 0.84;
   ctx.fillStyle = HU_INK;
   ctx.beginPath();
-  ctx.arc(cx, cy, R - line * 0.2, mark - sector / 2, mark + sector / 2);
-  ctx.arc(cx, cy, outerBand, mark + sector / 2, mark - sector / 2, true);
+  ctx.arc(cx, cy, R - line * 0.15, mark - Math.PI / 3, mark + Math.PI / 3);
+  ctx.arc(cx, cy, rimInner, mark + Math.PI / 3, mark - Math.PI / 3, true);
   ctx.closePath();
   ctx.fill();
 
-  for (const printed of [11, 12, 1]) {
-    const a = monthAngle(printed, month);
-    const half = printed === 12 ? 0.34 : 0.26;
-    ctx.beginPath();
-    ctx.arc(cx, cy, innerR + tick * 1.15, a - half, a + half);
-    ctx.arc(cx, cy, innerR + line, a + half, a - half, true);
-    ctx.closePath();
-    ctx.fill();
-  }
+  // Inner black field under the printed 12, clear of the month digits.
+  ctx.beginPath();
+  ctx.arc(cx, cy, innerR + tick * 0.95, mark - 0.42, mark + 0.42);
+  ctx.arc(cx, cy, innerR + line * 0.4, mark + 0.42, mark - 0.42, true);
+  ctx.closePath();
+  ctx.fill();
 
   ctx.beginPath();
   ctx.arc(cx, cy, R, 0, Math.PI * 2);
-  ctx.lineWidth = line * 1.35;
+  ctx.lineWidth = line * 1.4;
   ctx.strokeStyle = HU_INK;
   ctx.stroke();
 
@@ -263,15 +253,15 @@ function drawHuPlakette(
   ctx.lineWidth = line;
   ctx.lineCap = "butt";
   for (let m = 1; m <= 12; m += 1) {
-    const boundary = monthAngle(m, month) + Math.PI / 12;
+    const boundary = huMonthAngle(m, month) - Math.PI / 12;
     const c = Math.cos(boundary);
     const s = Math.sin(boundary);
     ctx.beginPath();
-    ctx.moveTo(cx + c * (R - line * 0.4), cy + s * (R - line * 0.4));
+    ctx.moveTo(cx + c * (R - line * 0.3), cy + s * (R - line * 0.3));
     ctx.lineTo(cx + c * (R - tick), cy + s * (R - tick));
     ctx.stroke();
     ctx.beginPath();
-    ctx.moveTo(cx + c * (innerR + line * 0.2), cy + s * (innerR + line * 0.2));
+    ctx.moveTo(cx + c * innerR, cy + s * innerR);
     ctx.lineTo(cx + c * (innerR + tick), cy + s * (innerR + tick));
     ctx.stroke();
   }
@@ -279,23 +269,26 @@ function drawHuPlakette(
   ctx.fillStyle = HU_INK;
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
-  const monthSize = Math.max(6, R * (4 / 17.5) * 1.22);
+  const monthSize = Math.max(6, R * (4 / 17.5) * 1.28);
   for (let m = 1; m <= 12; m += 1) {
-    const a = monthAngle(m, month);
+    const a = huMonthAngle(m, month);
     const label = String(m);
     const font = label.length > 1 ? FONT_HU_ENG : FONT_HU;
     ctx.save();
     ctx.translate(cx + Math.cos(a) * numberR, cy + Math.sin(a) * numberR);
     ctx.rotate(a + Math.PI / 2);
     ctx.font = `700 ${monthSize}px "${font}", "Arial Narrow", Arial, sans-serif`;
-    ctx.fillText(label, 0, monthSize * 0.04);
+    ctx.fillText(label, 0, 0);
     ctx.restore();
   }
 
-  // Applied stickers keep the year upright while the month ring turns.
-  const yearSize = Math.max(8, R * (5 / 17.5) * 1.55);
+  const yearSize = Math.max(8, R * (5 / 17.5) * 1.5);
+  ctx.save();
+  ctx.translate(cx, cy);
+  ctx.rotate(huYearRotation(month));
   ctx.font = `700 ${yearSize}px "${FONT_HU_ENG}", "Arial Narrow", Arial, sans-serif`;
-  ctx.fillText(String(year).slice(-2), cx, cy + yearSize * 0.04);
+  ctx.fillText(String(year).slice(-2), 0, yearSize * 0.04);
+  ctx.restore();
   ctx.restore();
 }
 
@@ -338,30 +331,28 @@ let carbonPattern: CanvasPattern | null = null;
 let carbonGlossPattern: CanvasPattern | null = null;
 
 function makeCarbonPattern(gloss: boolean): CanvasPattern {
+  // Large tiles so the twill still reads after the plate is scaled to 420×100.
   const tile = document.createElement("canvas");
-  tile.width = 16;
-  tile.height = 16;
+  tile.width = 96;
+  tile.height = 96;
   const t = tile.getContext("2d");
   if (!t) throw new Error("Canvas wird nicht unterstützt.");
-  t.fillStyle = gloss ? "#141414" : "#1b1b1b";
-  t.fillRect(0, 0, 16, 16);
-  t.strokeStyle = gloss ? "#3a3a3a" : "#2c2c2c";
-  t.lineWidth = 1.2;
-  for (let i = -16; i < 32; i += 4) {
-    t.beginPath();
-    t.moveTo(i, 0);
-    t.lineTo(i + 16, 16);
-    t.stroke();
-    t.beginPath();
-    t.moveTo(i + 16, 0);
-    t.lineTo(i, 16);
-    t.stroke();
-  }
-  t.fillStyle = gloss ? "rgba(255,255,255,0.10)" : "rgba(255,255,255,0.04)";
-  for (let y = 0; y < 16; y += 4) {
-    for (let x = (y / 4) % 2 === 0 ? 0 : 2; x < 16; x += 4) {
-      t.fillRect(x, y, 2, 2);
+  t.fillStyle = "#0c0c0c";
+  t.fillRect(0, 0, 96, 96);
+  for (let y = 0; y < 96; y += 24) {
+    for (let x = 0; x < 96; x += 24) {
+      const odd = ((x + y) / 24) % 2 === 0;
+      t.fillStyle = odd ? "#3a3a3a" : "#141414";
+      t.fillRect(x, y, 24, 24);
+      t.fillStyle = odd ? "#555555" : "#1c1c1c";
+      t.fillRect(x + 2, y + 2, 9, 20);
+      t.fillStyle = "#080808";
+      t.fillRect(x + 13, y + 2, 9, 20);
     }
+  }
+  if (gloss) {
+    t.fillStyle = "rgba(255,255,255,0.12)";
+    t.fillRect(0, 0, 96, 18);
   }
   const pattern = t.createPattern(tile, "repeat");
   if (!pattern) throw new Error("Carbonmuster fehlt.");
