@@ -1,7 +1,7 @@
 import { huColorForYear } from "./hu";
 import { suffixFor } from "./validation";
 import { wappenImage } from "./wappen";
-import type { PlateInput } from "./types";
+import type { PlateInput, PlateStyle } from "./types";
 
 export interface RenderOptions {
   width: number;
@@ -11,6 +11,9 @@ export interface RenderOptions {
 
 const FONT_MTL = "PlateMtl";
 const FONT_ENG = "PlateEng";
+const FONT_HU = "HuDin";
+const FONT_HU_ENG = "HuDinCondensed";
+const HU_INK = "#0A0A0D";
 
 /** One-line plate, FZV Anlage 4 / DIN 74069. */
 const ONE = {
@@ -74,6 +77,8 @@ export function loadPlateFonts(): Promise<void> {
       const faces = [
         new FontFace(FONT_MTL, `url(${base}fonts/GL-Nummernschild-Mtl.ttf)`),
         new FontFace(FONT_ENG, `url(${base}fonts/GL-Nummernschild-Eng.ttf)`),
+        new FontFace(FONT_HU, `url(${base}fonts/D-DIN.ttf)`),
+        new FontFace(FONT_HU_ENG, `url(${base}fonts/D-DINCondensed.ttf)`),
       ];
       await Promise.all(faces.map((f) => f.load()));
       for (const face of faces) document.fonts.add(face);
@@ -189,6 +194,12 @@ function drawEuBand(
   ctx.fillText("D", cx, y + h * 0.78);
 }
 
+function monthAngle(printedMonth: number, dueMonth: number): number {
+  // Printed sticker has 12 at the top and 1 to the right. The due month is rotated to the top.
+  const steps = (printedMonth - dueMonth + 12) % 12;
+  return -Math.PI / 2 + (steps * Math.PI) / 6;
+}
+
 function drawHuPlakette(
   ctx: CanvasRenderingContext2D,
   cx: number,
@@ -198,43 +209,93 @@ function drawHuPlakette(
   month: number,
 ): void {
   const color = huColorForYear(year);
+  const R = radius;
+  // StVZO Anlage IX, scaled from the 35 mm sticker: 0.7 mm lines, 3 mm ticks,
+  // 4 mm month digits, 5 mm year digits.
+  const line = Math.max(1, R * (0.7 / 17.5));
+  const tick = R * (3 / 17.5);
+  const innerR = R * (6.15 / 17.5);
+  // Black rim stays outside the month digits so 11, 12 and 1 remain readable.
+  const outerBand = R * 0.86;
+  const numberR = R * 0.655;
+
   ctx.save();
   ctx.beginPath();
-  ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+  ctx.arc(cx, cy, R, 0, Math.PI * 2);
   ctx.fillStyle = color.fill;
   ctx.fill();
-  ctx.lineWidth = Math.max(1, radius * 0.06);
-  ctx.strokeStyle = color.ring;
-  ctx.stroke();
 
+  // Black fields sit on the printed 11-12-1 sector and move with the sticker.
+  const mark = monthAngle(12, month);
+  const sector = Math.PI / 3;
+  ctx.fillStyle = HU_INK;
   ctx.beginPath();
-  ctx.arc(cx, cy, radius * 0.62, 0, Math.PI * 2);
-  ctx.fillStyle = "rgba(255,255,255,0.16)";
+  ctx.arc(cx, cy, R - line * 0.2, mark - sector / 2, mark + sector / 2);
+  ctx.arc(cx, cy, outerBand, mark + sector / 2, mark - sector / 2, true);
+  ctx.closePath();
   ctx.fill();
 
-  ctx.fillStyle = "#111";
-  ctx.textAlign = "center";
-  ctx.textBaseline = "middle";
-  ctx.font = `700 ${Math.max(7, Math.round(radius * 0.30))}px "Arial", sans-serif`;
-  for (let m = 1; m <= 12; m += 1) {
-    const offset = (m - month + 12) % 12;
-    const angle = -Math.PI / 2 - (offset * Math.PI) / 6;
-    const tx = cx + Math.cos(angle) * radius * 0.78;
-    const ty = cy + Math.sin(angle) * radius * 0.78;
-    ctx.fillText(String(m), tx, ty);
+  for (const printed of [11, 12, 1]) {
+    const a = monthAngle(printed, month);
+    const half = printed === 12 ? 0.34 : 0.26;
+    ctx.beginPath();
+    ctx.arc(cx, cy, innerR + tick * 1.15, a - half, a + half);
+    ctx.arc(cx, cy, innerR + line, a + half, a - half, true);
+    ctx.closePath();
+    ctx.fill();
   }
 
-  const decOffset = (12 - month + 12) % 12;
-  const decAngle = -Math.PI / 2 - (decOffset * Math.PI) / 6;
-  ctx.strokeStyle = "#111";
-  ctx.lineWidth = Math.max(1.2, radius * 0.08);
   ctx.beginPath();
-  ctx.arc(cx, cy, radius * 0.93, decAngle - 0.28, decAngle + 0.28);
+  ctx.arc(cx, cy, R, 0, Math.PI * 2);
+  ctx.lineWidth = line * 1.35;
+  ctx.strokeStyle = HU_INK;
   ctx.stroke();
 
-  ctx.fillStyle = "#111";
-  ctx.font = `800 ${Math.round(radius * 0.52)}px "Arial", sans-serif`;
-  ctx.fillText(String(year).slice(-2), cx, cy + radius * 0.02);
+  ctx.beginPath();
+  ctx.arc(cx, cy, innerR, 0, Math.PI * 2);
+  ctx.fillStyle = color.fill;
+  ctx.fill();
+  ctx.lineWidth = line;
+  ctx.strokeStyle = HU_INK;
+  ctx.stroke();
+
+  ctx.strokeStyle = HU_INK;
+  ctx.lineWidth = line;
+  ctx.lineCap = "butt";
+  for (let m = 1; m <= 12; m += 1) {
+    const boundary = monthAngle(m, month) + Math.PI / 12;
+    const c = Math.cos(boundary);
+    const s = Math.sin(boundary);
+    ctx.beginPath();
+    ctx.moveTo(cx + c * (R - line * 0.4), cy + s * (R - line * 0.4));
+    ctx.lineTo(cx + c * (R - tick), cy + s * (R - tick));
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(cx + c * (innerR + line * 0.2), cy + s * (innerR + line * 0.2));
+    ctx.lineTo(cx + c * (innerR + tick), cy + s * (innerR + tick));
+    ctx.stroke();
+  }
+
+  ctx.fillStyle = HU_INK;
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  const monthSize = Math.max(6, R * (4 / 17.5) * 1.22);
+  for (let m = 1; m <= 12; m += 1) {
+    const a = monthAngle(m, month);
+    const label = String(m);
+    const font = label.length > 1 ? FONT_HU_ENG : FONT_HU;
+    ctx.save();
+    ctx.translate(cx + Math.cos(a) * numberR, cy + Math.sin(a) * numberR);
+    ctx.rotate(a + Math.PI / 2);
+    ctx.font = `700 ${monthSize}px "${font}", "Arial Narrow", Arial, sans-serif`;
+    ctx.fillText(label, 0, monthSize * 0.04);
+    ctx.restore();
+  }
+
+  // Applied stickers keep the year upright while the month ring turns.
+  const yearSize = Math.max(8, R * (5 / 17.5) * 1.55);
+  ctx.font = `700 ${yearSize}px "${FONT_HU_ENG}", "Arial Narrow", Arial, sans-serif`;
+  ctx.fillText(String(year).slice(-2), cx, cy + yearSize * 0.04);
   ctx.restore();
 }
 
@@ -273,6 +334,53 @@ function drawSeal(
   ctx.restore();
 }
 
+let carbonPattern: CanvasPattern | null = null;
+let carbonGlossPattern: CanvasPattern | null = null;
+
+function makeCarbonPattern(gloss: boolean): CanvasPattern {
+  const tile = document.createElement("canvas");
+  tile.width = 16;
+  tile.height = 16;
+  const t = tile.getContext("2d");
+  if (!t) throw new Error("Canvas wird nicht unterstützt.");
+  t.fillStyle = gloss ? "#141414" : "#1b1b1b";
+  t.fillRect(0, 0, 16, 16);
+  t.strokeStyle = gloss ? "#3a3a3a" : "#2c2c2c";
+  t.lineWidth = 1.2;
+  for (let i = -16; i < 32; i += 4) {
+    t.beginPath();
+    t.moveTo(i, 0);
+    t.lineTo(i + 16, 16);
+    t.stroke();
+    t.beginPath();
+    t.moveTo(i + 16, 0);
+    t.lineTo(i, 16);
+    t.stroke();
+  }
+  t.fillStyle = gloss ? "rgba(255,255,255,0.10)" : "rgba(255,255,255,0.04)";
+  for (let y = 0; y < 16; y += 4) {
+    for (let x = (y / 4) % 2 === 0 ? 0 : 2; x < 16; x += 4) {
+      t.fillRect(x, y, 2, 2);
+    }
+  }
+  const pattern = t.createPattern(tile, "repeat");
+  if (!pattern) throw new Error("Carbonmuster fehlt.");
+  return pattern;
+}
+
+function glyphPattern(style: PlateStyle): string | CanvasPattern {
+  if (style === "carbon" || style === "carbon-glanz") {
+    if (style === "carbon") {
+      carbonPattern ??= makeCarbonPattern(false);
+      return carbonPattern;
+    }
+    carbonGlossPattern ??= makeCarbonPattern(true);
+    return carbonGlossPattern;
+  }
+  if (style === "3d-matt") return "#1a1a1a";
+  return "#141414";
+}
+
 function drawGlyph(
   ctx: CanvasRenderingContext2D,
   ch: string,
@@ -281,17 +389,35 @@ function drawGlyph(
   slotW: number,
   font: string,
   fontSize: number,
+  style: PlateStyle,
 ): void {
   ctx.font = `${fontSize}px "${font}"`;
   const natural = Math.max(1, ctx.measureText(ch).width);
   const scaleX = slotW / natural;
+  const raised = style !== "classic";
   ctx.save();
   ctx.translate(x, baseline);
   ctx.scale(scaleX, 1);
   ctx.font = `${fontSize}px "${font}"`;
   ctx.textAlign = "left";
   ctx.textBaseline = "alphabetic";
-  ctx.fillStyle = "#141414";
+  if (raised) {
+    const depth = Math.max(1, fontSize * 0.035);
+    ctx.fillStyle = "rgba(0,0,0,0.38)";
+    ctx.fillText(ch, depth * 0.7, depth);
+    ctx.fillStyle = "rgba(255,255,255,0.16)";
+    ctx.fillText(ch, -depth * 0.25, -depth * 0.35);
+  }
+  if (style === "3d-glanz") {
+    const g = ctx.createLinearGradient(0, -fontSize, 0, fontSize * 0.2);
+    g.addColorStop(0, "#5a5a5a");
+    g.addColorStop(0.22, "#1a1a1a");
+    g.addColorStop(0.55, "#050505");
+    g.addColorStop(1, "#303030");
+    ctx.fillStyle = g;
+  } else {
+    ctx.fillStyle = glyphPattern(style);
+  }
   ctx.fillText(ch, 0, 0);
   ctx.restore();
 }
@@ -307,12 +433,13 @@ function drawGroup(
   sx: number,
   font: string,
   fontSize: number,
+  style: PlateStyle,
 ): number {
   let cursor = x;
   for (let i = 0; i < text.length; i += 1) {
     const ch = text[i]!;
     const slotW = slotMm(ch, script, spec) * sx;
-    drawGlyph(ctx, ch, cursor, baseline, slotW, font, fontSize);
+    drawGlyph(ctx, ch, cursor, baseline, slotW, font, fontSize, style);
     cursor += slotW + (i < text.length - 1 ? gapPx : 0);
   }
   return cursor;
@@ -439,8 +566,8 @@ export function drawPlate(ctx: CanvasRenderingContext2D, opts: RenderOptions): v
   roundRect(ctx, 0, 0, width, height, radius);
   ctx.clip();
 
-  // Raised black frame, then the reflective white field inside it.
-  ctx.fillStyle = "#111111";
+  // Classic plates keep the current black frame. 3D and carbon plates use a matte black rim.
+  ctx.fillStyle = input.style === "classic" ? "#111111" : "#161616";
   ctx.fillRect(0, 0, width, height);
 
   const innerR = Math.max(0, radius - border);
@@ -487,7 +614,7 @@ export function drawPlate(ctx: CanvasRenderingContext2D, opts: RenderOptions): v
     const inkTop = (height - capPx) / 2;
     const baseline = inkTop + ascentPx;
     let x = contentLeft + sidePad;
-    x = drawGroup(ctx, district, x, baseline, fit.script, spec, charGap, sx, font, fontSize);
+    x = drawGroup(ctx, district, x, baseline, fit.script, spec, charGap, sx, font, fontSize, input.style);
 
     const stickerCx = x + sealGap / 2;
     const huR = (spec.huD / 2) * sy;
@@ -502,9 +629,9 @@ export function drawPlate(ctx: CanvasRenderingContext2D, opts: RenderOptions): v
     }
 
     x += sealGap;
-    x = drawGroup(ctx, letters, x, baseline, fit.script, spec, charGap, sx, font, fontSize);
+    x = drawGroup(ctx, letters, x, baseline, fit.script, spec, charGap, sx, font, fontSize, input.style);
     x += groupGap;
-    drawGroup(ctx, number, x, baseline, fit.script, spec, charGap, sx, font, fontSize);
+    drawGroup(ctx, number, x, baseline, fit.script, spec, charGap, sx, font, fontSize, input.style);
   } else {
     const lineMargin = ((spec.h - spec.charH * 2) / 3) * sy;
     const topInk = lineMargin;
@@ -516,7 +643,7 @@ export function drawPlate(ctx: CanvasRenderingContext2D, opts: RenderOptions): v
     const topUsed = dW + sealGap;
     const topAvail = contentRight - contentLeft - spec.padMin * 2 * sx;
     let x = contentLeft + spec.padMin * sx + Math.max(0, topAvail - topUsed) / 2;
-    x = drawGroup(ctx, district, x, topBase, fit.script, spec, charGap, sx, font, fontSize);
+    x = drawGroup(ctx, district, x, topBase, fit.script, spec, charGap, sx, font, fontSize, input.style);
 
     const stickerCx = x + sealGap / 2;
     const huR = (spec.huD / 2) * sy;
@@ -530,9 +657,9 @@ export function drawPlate(ctx: CanvasRenderingContext2D, opts: RenderOptions): v
     const nW = groupWidthMm(number, fit.script, spec, fit.charGap) * sx;
     const botUsed = lW + groupGap + nW;
     x = contentLeft + spec.padMin * sx + Math.max(0, topAvail - botUsed) / 2;
-    x = drawGroup(ctx, letters, x, botBase, fit.script, spec, charGap, sx, font, fontSize);
+    x = drawGroup(ctx, letters, x, botBase, fit.script, spec, charGap, sx, font, fontSize, input.style);
     x += groupGap;
-    drawGroup(ctx, number, x, botBase, fit.script, spec, charGap, sx, font, fontSize);
+    drawGroup(ctx, number, x, botBase, fit.script, spec, charGap, sx, font, fontSize, input.style);
   }
 
   if (input.seasonal) {

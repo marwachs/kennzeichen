@@ -1,5 +1,6 @@
 export type PlateKind = "normal" | "e" | "h";
 export type PlateLayout = "one-line" | "two-line";
+export type PlateStyle = "classic" | "3d-matt" | "3d-glanz" | "carbon" | "carbon-glanz";
 export type DistrictStatus = "current" | "alt";
 
 export interface District {
@@ -23,6 +24,7 @@ export interface PlateInput {
   state: string;
   showHu: boolean;
   showSeal: boolean;
+  style: PlateStyle;
 }
 
 export interface ValidationIssue {

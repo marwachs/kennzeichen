@@ -7,7 +7,7 @@ Die Bilder sind nur für den Bildschirm im Auto bzw. für die Tesla-App gedacht.
 ## Benutzung
 
 1. Unterscheidungszeichen, Buchstaben und Zahl eingeben. Das Bundesland der Stempelplakette wird aus dem Kürzel vorausgewählt.
-2. Bei Bedarf E-, H- oder Saisonkennzeichen sowie ein- oder zweizeilige Darstellung wählen.
+2. Bei Bedarf E-, H- oder Saisonkennzeichen, ein- oder zweizeilige Darstellung und die Schrift wählen: klassisch, 3D schwarz matt oder hochglanz, Carbon matt oder glanz.
 3. Die Vorschau prüfen und eine Datei exportieren:
    - Tesla-Decal 256×256 oder 128×128
    - LicensePlate 420×100 oder 420×200
@@ -53,6 +53,12 @@ Die amtliche FE-Schrift ist nicht frei lizenziert. Diese App bettet **GL-Nummern
 - Quelle: https://github.com/Gutenberg-Labo/GL-Nummernschild
 - Lizenz: freie Nutzung, Kopie und Weitergabe mit oder ohne Änderung, kommerziell und nichtkommerziell, ohne Gewähr
 - Lizenztext: `public/fonts/LICENSE.txt`
+
+Die Prüfplakette verwendet **D-DIN** und **D-DIN Condensed** als freie Annäherung an DIN 1451 Mittel- und Engschrift.
+
+- Quelle: https://github.com/amcchord/datto-d-din
+- Lizenz: SIL Open Font License 1.1
+- Lizenztext: `public/fonts/D-DIN-OFL.txt`
 
 ## Wappen
 

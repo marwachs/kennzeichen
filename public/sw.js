@@ -1,4 +1,4 @@
-const CACHE = "kennzeichen-v2";
+const CACHE = "kennzeichen-v3";
 const PRECACHE = [
   "./",
   "./index.html",
@@ -9,7 +9,10 @@ const PRECACHE = [
   "./icons/apple-touch-icon.png",
   "./fonts/GL-Nummernschild-Mtl.ttf",
   "./fonts/GL-Nummernschild-Eng.ttf",
+  "./fonts/D-DIN.ttf",
+  "./fonts/D-DINCondensed.ttf",
   "./fonts/LICENSE.txt",
+  "./fonts/D-DIN-OFL.txt",
   "./wappen/BW.svg",
   "./wappen/BY.svg",
   "./wappen/BE.svg",

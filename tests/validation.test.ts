@@ -23,6 +23,7 @@ function base(over: Partial<PlateInput> = {}): PlateInput {
     state: "Berlin",
     showHu: true,
     showSeal: true,
+    style: "classic",
     ...over,
   };
 }

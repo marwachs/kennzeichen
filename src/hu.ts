@@ -1,13 +1,13 @@
 import type { HuColor } from "./types";
 
-/** Official HU sticker colors since 1974, six-year rotation (StVZO). */
+/** Official HU sticker colors, six-year rotation (StVZO Anlage IX). Hex values are sRGB approximations of the RAL tones. */
 const HU_COLORS: Record<number, HuColor> = {
-  0: { name: "Braun", ral: "8004", fill: "#8d5a3c", ring: "#6e432c" },
-  1: { name: "Rosa", ral: "3015", fill: "#e3a0b5", ring: "#c47d96" },
-  2: { name: "Grün", ral: "6018", fill: "#4caf3a", ring: "#2f8a24" },
-  3: { name: "Orange", ral: "2000", fill: "#e36a12", ring: "#b84e08" },
-  4: { name: "Blau", ral: "5015", fill: "#1f7ec8", ring: "#155e99" },
-  5: { name: "Gelb", ral: "1012", fill: "#e0b000", ring: "#b38c00" },
+  0: { name: "Braun", ral: "8004", fill: "#8F4E35", ring: "#6d3b28" },
+  1: { name: "Rosa", ral: "3015", fill: "#E1A6AD", ring: "#c4848c" },
+  2: { name: "Grün", ral: "6018", fill: "#48A43F", ring: "#347a2e" },
+  3: { name: "Orange", ral: "2000", fill: "#DD7907", ring: "#b05f05" },
+  4: { name: "Blau", ral: "5015", fill: "#2874B2", ring: "#1c5686" },
+  5: { name: "Gelb", ral: "1012", fill: "#DDAF27", ring: "#b08a1c" },
 };
 
 export function huColorForYear(year: number): HuColor {

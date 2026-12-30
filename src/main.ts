@@ -5,7 +5,7 @@ import { huColorForYear, huYearOptions } from "./hu";
 import { drawPlate, loadPlateFonts, platePixelSize } from "./render";
 import { loadWappen } from "./wappen";
 import { BUNDESLAENDER, defaultStateForDistrict } from "./states";
-import type { PlateInput, PlateKind, PlateLayout } from "./types";
+import type { PlateInput, PlateKind, PlateLayout, PlateStyle } from "./types";
 import { validatePlate } from "./validation";
 
 const MONTHS = [
@@ -27,6 +27,7 @@ const state: PlateInput = {
   state: "Berlin",
   showHu: true,
   showSeal: true,
+  style: "classic",
 };
 
 let previewBg: "dark" | "light" | "check" = "dark";
@@ -92,6 +93,16 @@ app.innerHTML = `
         </select>
       </label>
     </div>
+    <label class="field" style="margin-top:10px">Schrift auf dem Schild
+      <select id="style">
+        <option value="classic" selected>Klassisch</option>
+        <option value="3d-matt">3D Schwarz matt</option>
+        <option value="3d-glanz">3D Schwarz hochglanz</option>
+        <option value="carbon">Carbon matt</option>
+        <option value="carbon-glanz">Carbon glanz</option>
+      </select>
+    </label>
+    <p class="hint">3D- und Carbon-Kennzeichen haben erhabene Zeichen. Der Rand bleibt matt schwarz, auch bei Glanz und Carbon.</p>
     <div class="toggles">
       <label class="toggle"><input type="checkbox" id="seasonal" /> Saisonkennzeichen</label>
     </div>
@@ -219,6 +230,7 @@ function readForm(): void {
   state.state = $<HTMLSelectElement>("state").value;
   state.showHu = $<HTMLInputElement>("show-hu").checked;
   state.showSeal = $<HTMLInputElement>("show-seal").checked;
+  state.style = $<HTMLSelectElement>("style").value as PlateStyle;
 }
 
 function currentInput(): PlateInput {
@@ -306,7 +318,7 @@ function renderPreview(): void {
 function bind(): void {
   fillSelects();
   const ids = [
-    "district", "letters", "digits", "kind", "layout", "seasonal",
+    "district", "letters", "digits", "kind", "layout", "style", "seasonal",
     "season-start", "season-end", "hu-year", "hu-month", "state", "show-hu", "show-seal",
   ];
   for (const id of ids) {
