@@ -1,0 +1,20 @@
+{
+  "name": "kennzeichen",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:pages": "tsc --noEmit && BASE_PATH=/kennzeichen/ vite build",
+    "preview": "vite preview",
+    "test": "vitest run && env -u BASE_PATH npm run build && node tests/export-check.mjs",
+    "test:unit": "vitest run"
+  },
+  "devDependencies": {
+    "playwright": "^1.57.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0",
+    "vitest": "^3.2.4"
+  }
+}

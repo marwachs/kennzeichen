@@ -1,0 +1,4748 @@
+[
+  {
+    "code": "A",
+    "name": "Stadt Augsburg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "AA",
+    "name": "Ostalbkreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "AB",
+    "name": "Stadt Aschaffenburg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "ABG",
+    "name": "Landkreis Altenburger Land",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "ABI",
+    "name": "Landkreis Anhalt-Bitterfeld",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "AC",
+    "name": "Städteregion Aachen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "AE",
+    "name": "Vogtlandkreis",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "AH",
+    "name": "Kreis Borken",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "AIB",
+    "name": "Landkreis München",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "AIC",
+    "name": "Landkreis Aichach-Friedberg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "AK",
+    "name": "Landkreis Altenkirchen (Westerwald)",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "AL",
+    "name": "Altena (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "ALF",
+    "name": "Landkreis Hildesheim",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "ALS",
+    "name": "Alsfeld, seit 1972 Vogelsbergkreis (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "ALZ",
+    "name": "Landkreis Aschaffenburg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "AM",
+    "name": "Stadt Amberg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "AN",
+    "name": "Stadt Ansbach",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "ANA",
+    "name": "Erzgebirgskreis",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "ANG",
+    "name": "Landkreis Uckermark",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "ANK",
+    "name": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "AP",
+    "name": "Landkreis Weimarer Land",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "APD",
+    "name": "Landkreis Weimarer Land",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "AR",
+    "name": "Arnsberg (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "ARN",
+    "name": "Ilm-Kreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "ART",
+    "name": "Kyffhäuserkreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "AS",
+    "name": "Landkreis Amberg-Sulzbach",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "ASD",
+    "name": "Aschendorf (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "ASL",
+    "name": "Salzlandkreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "ASZ",
+    "name": "Erzgebirgskreis",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "AT",
+    "name": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "AU",
+    "name": "Erzgebirgskreis",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "AUR",
+    "name": "Landkreis Aurich",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "AW",
+    "name": "Landkreis Ahrweiler",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "AZ",
+    "name": "Landkreis Alzey-Worms",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "AZE",
+    "name": "Landkreis Anhalt-Bitterfeld",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "AÖ",
+    "name": "Landkreis Altötting",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "B",
+    "name": "Stadt Berlin",
+    "state": "Berlin",
+    "status": "current"
+  },
+  {
+    "code": "BA",
+    "name": "Stadt Bamberg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "BAD",
+    "name": "Stadt Baden-Baden",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "BAR",
+    "name": "Landkreis Barnim",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "BB",
+    "name": "Landkreis Böblingen",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "BBG",
+    "name": "Salzlandkreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "BBL",
+    "name": "Brandenburg, Landesregierung, Landtag und Polizei",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "BC",
+    "name": "Landkreis Biberach",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "BCH",
+    "name": "Neckar-Odenwald-Kreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "BD",
+    "name": "Deutscher Bundestag, Bundesrat, Bundespräsidialamt, Bundesregierung, Bundesministerien, Bundesfinanzverwaltung (z. B. Zoll) und Bundesverfassungsgericht",
+    "state": "bundesweit",
+    "status": "current"
+  },
+  {
+    "code": "BE",
+    "name": "Kreis Warendorf",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "BED",
+    "name": "Landkreis Mittelsachsen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "BEI",
+    "name": "Beilngries (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "BEL",
+    "name": "Landkreis Potsdam-Mittelmark",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "BER",
+    "name": "Landkreis Barnim",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "BF",
+    "name": "Kreis Steinfurt",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "BG",
+    "name": "Bundesgrenzschutz (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "BGD",
+    "name": "Landkreis Berchtesgadener Land",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "BGL",
+    "name": "Landkreis Berchtesgadener Land",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "BH",
+    "name": "Ortenaukreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "BI",
+    "name": "Stadt Bielefeld",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "BID",
+    "name": "Landkreis Marburg-Biedenkopf",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "BIN",
+    "name": "Landkreis Mainz-Bingen",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "BIR",
+    "name": "Landkreis Birkenfeld",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "BIT",
+    "name": "Eifelkreis Bitburg-Prüm",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "BIW",
+    "name": "Landkreis Bautzen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "BK",
+    "name": "Rems-Murr-Kreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "BKS",
+    "name": "Landkreis Bernkastel-Wittlich",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "BL",
+    "name": "Zollernalbkreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "BLB",
+    "name": "Kreis Siegen-Wittgenstein",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "BLK",
+    "name": "Burgenlandkreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "BM",
+    "name": "Rhein-Erft-Kreis",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "BN",
+    "name": "Stadt Bonn",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "BNA",
+    "name": "Landkreis Leipzig",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "BO",
+    "name": "Stadt Bochum",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "BOG",
+    "name": "Landkreis Straubing-Bogen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "BOH",
+    "name": "Kreis Borken",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "BOR",
+    "name": "Kreis Borken",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "BOT",
+    "name": "Stadt Bottrop",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "BP",
+    "name": "Bundespolizei",
+    "state": "bundesweit",
+    "status": "current"
+  },
+  {
+    "code": "BR",
+    "name": "Landkreis Karlsruhe",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "BRA",
+    "name": "Landkreis Wesermarsch",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "BRB",
+    "name": "Stadt Brandenburg an der Havel",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "BRG",
+    "name": "Landkreis Jerichower Land",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "BRI",
+    "name": "Brilon (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "BRK",
+    "name": "Landkreis Bad Kissingen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "BRL",
+    "name": "Landkreis Goslar",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "BRV",
+    "name": "Landkreis Rotenburg (Wümme)",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "BS",
+    "name": "Stadt Braunschweig",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "BSB",
+    "name": "Landkreis Osnabrück",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "BSK",
+    "name": "Landkreis Oder-Spree",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "BT",
+    "name": "Stadt Bayreuth",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "BTF",
+    "name": "Landkreis Anhalt-Bitterfeld",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "BU",
+    "name": "Burgdorf (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "BUL",
+    "name": "Landkreis Amberg-Sulzbach",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "BW",
+    "name": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes",
+    "state": "bundesweit",
+    "status": "current"
+  },
+  {
+    "code": "BWL",
+    "name": "Baden-Württemberg, Landesregierung, Landtag und Polizei",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "BYL",
+    "name": "Bayern, Landesregierung und Landtag",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "BZ",
+    "name": "Landkreis Bautzen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "BZA",
+    "name": "Bergzabern (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "BÖ",
+    "name": "Landkreis Börde",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "BÜD",
+    "name": "Wetteraukreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "BÜR",
+    "name": "Kreis Paderborn",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "BÜS",
+    "name": "Gemeinde Büsingen am Hochrhein (Gemeinde im Landkreis Konstanz, deutsche Exklave in der Schweiz)",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "BÜZ",
+    "name": "Landkreis Rostock",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "C",
+    "name": "Stadt Chemnitz",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "CA",
+    "name": "Landkreis Oberspreewald-Lausitz",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "CAS",
+    "name": "Kreis Recklinghausen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "CB",
+    "name": "Stadt Cottbus",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "CE",
+    "name": "Landkreis Celle",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "CHA",
+    "name": "Landkreis Cham",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "CLP",
+    "name": "Landkreis Cloppenburg",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "CLZ",
+    "name": "Landkreis Goslar",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "CO",
+    "name": "Stadt Coburg und Landkreis Coburg (– Zweckverband Zulassungsstelle Coburg)",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "COC",
+    "name": "Landkreis Cochem-Zell",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "COE",
+    "name": "Kreis Coesfeld",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "CR",
+    "name": "Landkreis Schwäbisch Hall",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "CUX",
+    "name": "Landkreis Cuxhaven",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "CW",
+    "name": "Landkreis Calw",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "D",
+    "name": "Stadt Düsseldorf",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "DA",
+    "name": "Landkreis Darmstadt-Dieburg und Stadt Darmstadt",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "DAH",
+    "name": "Landkreis Dachau",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "DAN",
+    "name": "Landkreis Lüchow-Dannenberg",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "DAU",
+    "name": "Landkreis Vulkaneifel",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "DB",
+    "name": "Deutsche Bundesbahn (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "DBR",
+    "name": "Landkreis Rostock",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "DD",
+    "name": "Stadt Dresden",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "DE",
+    "name": "Stadt Dessau-Roßlau",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "DEG",
+    "name": "Landkreis Deggendorf",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "DEL",
+    "name": "Stadt Delmenhorst",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "DGF",
+    "name": "Landkreis Dingolfing-Landau",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "DH",
+    "name": "Landkreis Diepholz",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "DI",
+    "name": "Landkreis Darmstadt-Dieburg",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "DIL",
+    "name": "Lahn-Dill-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "DIN",
+    "name": "Kreis Wesel",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "DIZ",
+    "name": "Rhein-Lahn-Kreis",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "DKB",
+    "name": "Landkreis Ansbach",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "DL",
+    "name": "Landkreis Mittelsachsen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "DLG",
+    "name": "Landkreis Dillingen an der Donau",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "DM",
+    "name": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "DN",
+    "name": "Kreis Düren",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "DO",
+    "name": "Stadt Dortmund",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "DON",
+    "name": "Landkreis Donau-Ries",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "DS",
+    "name": "Schwarzwald-Baar-Kreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "DT",
+    "name": "Kreis Lippe",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "DU",
+    "name": "Stadt Duisburg",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "DUD",
+    "name": "Landkreis Göttingen ohne die Stadt Göttingen",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "DW",
+    "name": "Landkreis Sächsische Schweiz-Osterzgebirge",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "DZ",
+    "name": "Landkreis Nordsachsen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "DÜW",
+    "name": "Landkreis Bad Dürkheim",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "E",
+    "name": "Stadt Essen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "EA",
+    "name": "Wartburgkreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "EB",
+    "name": "Landkreis Nordsachsen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "EBE",
+    "name": "Landkreis Ebersberg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "EBN",
+    "name": "Landkreis Haßberge",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "EBS",
+    "name": "Landkreis Bayreuth",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "ECK",
+    "name": "Kreis Rendsburg-Eckernförde",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "ED",
+    "name": "Landkreis Erding",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "EE",
+    "name": "Landkreis Elbe-Elster",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "EF",
+    "name": "Stadt Erfurt",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "EG",
+    "name": "Landkreis Rottal-Inn",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "EH",
+    "name": "Landkreis Oder-Spree",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "EHI",
+    "name": "Ehingen (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "EI",
+    "name": "Landkreis Eichstätt",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "EIC",
+    "name": "Landkreis Eichsfeld",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "EIH",
+    "name": "kreisfreie Stadt Eichstätt und Landkreis Eichstätt (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "EIL",
+    "name": "Landkreis Mansfeld-Südharz",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "EIN",
+    "name": "Landkreis Northeim",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "EIS",
+    "name": "Saale-Holzland-Kreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "EL",
+    "name": "Landkreis Emsland",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "EM",
+    "name": "Landkreis Emmendingen",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "EMD",
+    "name": "Stadt Emden",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "EMS",
+    "name": "Rhein-Lahn-Kreis",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "EN",
+    "name": "Ennepe-Ruhr-Kreis",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "ER",
+    "name": "Stadt Erlangen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "ERB",
+    "name": "Odenwaldkreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "ERH",
+    "name": "Landkreis Erlangen-Höchstadt",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "ERK",
+    "name": "Kreis Heinsberg",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "ERZ",
+    "name": "Erzgebirgskreis",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "ES",
+    "name": "Landkreis Esslingen",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "ESA",
+    "name": "Eisenach (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "ESB",
+    "name": "Landkreis Amberg-Sulzbach",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "ESW",
+    "name": "Werra-Meißner-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "EU",
+    "name": "Kreis Euskirchen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "EUT",
+    "name": "Eutin (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "EW",
+    "name": "Landkreis Barnim",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "F",
+    "name": "Stadt Frankfurt am Main",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "FAL",
+    "name": "Fallingbostel, ab 1977 Soltau-Fallingbostel (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "FB",
+    "name": "Wetteraukreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "FD",
+    "name": "Landkreis Fulda",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "FDB",
+    "name": "Landkreis Aichach-Friedberg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "FDS",
+    "name": "Landkreis Freudenstadt",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "FEU",
+    "name": "Landkreis Ansbach",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "FF",
+    "name": "Stadt Frankfurt (Oder)",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "FFB",
+    "name": "Landkreis Fürstenfeldbruck",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "FG",
+    "name": "Landkreis Mittelsachsen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "FH",
+    "name": "Frankfurt-Höchst (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "FI",
+    "name": "Landkreis Elbe-Elster",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "FKB",
+    "name": "Landkreis Waldeck-Frankenberg",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "FL",
+    "name": "Stadt Flensburg",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "FLÖ",
+    "name": "Landkreis Mittelsachsen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "FN",
+    "name": "Bodenseekreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "FO",
+    "name": "Landkreis Forchheim",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "FOR",
+    "name": "Landkreis Spree-Neiße",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "FR",
+    "name": "Stadt Freiburg im Breisgau",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "FRG",
+    "name": "Landkreis Freyung-Grafenau",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "FRI",
+    "name": "Landkreis Friesland",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "FRW",
+    "name": "Landkreis Märkisch-Oderland",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "FS",
+    "name": "Landkreis Freising",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "FT",
+    "name": "Stadt Frankenthal (Pfalz)",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "FTL",
+    "name": "Landkreis Sächsische Schweiz-Osterzgebirge",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "FW",
+    "name": "Landkreis Oder-Spree",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "FZ",
+    "name": "Schwalm-Eder-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "FÜ",
+    "name": "Stadt Fürth",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "FÜS",
+    "name": "Landkreis Ostallgäu",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "G",
+    "name": "Stadt Gera",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "GA",
+    "name": "Altmarkkreis Salzwedel",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "GAN",
+    "name": "Landkreis Northeim",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "GAP",
+    "name": "Landkreis Garmisch-Partenkirchen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "GC",
+    "name": "Landkreis Zwickau",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "GD",
+    "name": "Ostalbkreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "GDB",
+    "name": "Landkreis Nordwestmecklenburg ohne die Stadt Wismar",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "GE",
+    "name": "Stadt Gelsenkirchen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "GEL",
+    "name": "Kreis Kleve",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "GEM",
+    "name": "Gemünden am Main (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "GEO",
+    "name": "Landkreis Haßberge",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "GER",
+    "name": "Landkreis Germersheim",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "GF",
+    "name": "Landkreis Gifhorn",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "GG",
+    "name": "Kreis Groß-Gerau",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "GHA",
+    "name": "Landkreis Leipzig",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "GHC",
+    "name": "Landkreis Wittenberg",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "GI",
+    "name": "Landkreis Gießen",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "GK",
+    "name": "Kreis Heinsberg",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "GL",
+    "name": "Rheinisch-Bergischer Kreis",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "GLA",
+    "name": "Kreis Recklinghausen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "GM",
+    "name": "Oberbergischer Kreis",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "GMN",
+    "name": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "GN",
+    "name": "Main-Kinzig-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "GNT",
+    "name": "Landkreis Jerichower Land",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "GOA",
+    "name": "Rhein-Hunsrück-Kreis",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "GOH",
+    "name": "Rhein-Lahn-Kreis",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "GP",
+    "name": "Landkreis Göppingen",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "GR",
+    "name": "Landkreis Görlitz",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "GRA",
+    "name": "Landkreis Freyung-Grafenau",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "GRH",
+    "name": "Landkreis Meißen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "GRI",
+    "name": "Landkreis Rottal-Inn",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "GRM",
+    "name": "Landkreis Leipzig",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "GRS",
+    "name": "Gransee (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "GRZ",
+    "name": "Landkreis Greiz",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "GS",
+    "name": "Landkreis Goslar",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "GT",
+    "name": "Kreis Gütersloh",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "GTH",
+    "name": "Landkreis Gotha",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "GUB",
+    "name": "Landkreis Spree-Neiße",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "GUN",
+    "name": "Landkreis Weißenburg-Gunzenhausen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "GV",
+    "name": "Rhein-Kreis Neuss",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "GVM",
+    "name": "Landkreis Nordwestmecklenburg ohne die Stadt Wismar",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "GW",
+    "name": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "GZ",
+    "name": "Landkreis Günzburg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "GÖ",
+    "name": "Landkreis Göttingen Stadt Göttingen übriger Landkreis",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "GÜ",
+    "name": "Landkreis Rostock",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "H",
+    "name": "Region Hannover Stadt Hannover übrige Region",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "HA",
+    "name": "Stadt Hagen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "HAB",
+    "name": "Landkreis Bad Kissingen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "HAL",
+    "name": "Stadt Halle (Saale)",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "HAM",
+    "name": "Stadt Hamm",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "HAS",
+    "name": "Landkreis Haßberge",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "HB",
+    "name": "Stadt Bremen, Senat und Bürgerschaft",
+    "state": "Bremen",
+    "status": "current"
+  },
+  {
+    "code": "HBN",
+    "name": "Landkreis Hildburghausen",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "HBS",
+    "name": "Landkreis Harz",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "HC",
+    "name": "Landkreis Mittelsachsen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "HCH",
+    "name": "Landkreis Freudenstadt",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "HD",
+    "name": "Stadt Heidelberg",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "HDH",
+    "name": "Landkreis Heidenheim",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "HDL",
+    "name": "Landkreis Börde",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "HE",
+    "name": "Landkreis Helmstedt",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "HEB",
+    "name": "Landkreis Nürnberger Land",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "HEF",
+    "name": "Landkreis Hersfeld-Rotenburg",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "HEI",
+    "name": "Kreis Dithmarschen",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "HEL",
+    "name": "Hessen, Landesregierung und Landtag",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "HER",
+    "name": "Stadt Herne",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "HET",
+    "name": "Landkreis Mansfeld-Südharz",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "HF",
+    "name": "Kreis Herford",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "HG",
+    "name": "Hochtaunuskreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "HGN",
+    "name": "Landkreis Ludwigslust-Parchim",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "HGW",
+    "name": "Stadt Greifswald (große kreisangehörige Stadt im Landkreis Vorpommern-Greifswald)",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "HH",
+    "name": "Freie und Hansestadt Hamburg, Senat und Bürgerschaft",
+    "state": "Hamburg",
+    "status": "current"
+  },
+  {
+    "code": "HHM",
+    "name": "Burgenlandkreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "HI",
+    "name": "Landkreis Hildesheim",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "HIG",
+    "name": "Landkreis Eichsfeld",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "HIP",
+    "name": "Landkreis Roth",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "HK",
+    "name": "Landkreis Heidekreis",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "HL",
+    "name": "Stadt Lübeck",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "HM",
+    "name": "Landkreis Hameln-Pyrmont",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "HMÜ",
+    "name": "Landkreis Göttingen ohne die Stadt Göttingen",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "HN",
+    "name": "Stadt Heilbronn",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "HO",
+    "name": "Stadt Hof",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "HOG",
+    "name": "Landkreis Kassel",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "HOH",
+    "name": "Landkreis Haßberge",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "HOL",
+    "name": "Landkreis Holzminden",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "HOM",
+    "name": "Saarpfalz-Kreis ohne die Stadt St. Ingbert",
+    "state": "Saarland",
+    "status": "current"
+  },
+  {
+    "code": "HOR",
+    "name": "Landkreis Freudenstadt",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "HOT",
+    "name": "Landkreis Zwickau",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "HP",
+    "name": "Landkreis Bergstraße",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "HR",
+    "name": "Schwalm-Eder-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "HRO",
+    "name": "Stadt Rostock",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "HS",
+    "name": "Kreis Heinsberg",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "HSK",
+    "name": "Hochsauerlandkreis",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "HST",
+    "name": "Stadt Stralsund (große kreisangehörige Stadt im Landkreis Vorpommern-Rügen)",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "HU",
+    "name": "Stadt Hanau",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "HUS",
+    "name": "Husum (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "HV",
+    "name": "Landkreis Stendal",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "HVL",
+    "name": "Landkreis Havelland",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "HW",
+    "name": "Halle (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "HWI",
+    "name": "Stadt Wismar (große kreisangehörige Stadt im Landkreis Nordwestmecklenburg)",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "HX",
+    "name": "Kreis Höxter",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "HY",
+    "name": "Landkreis Bautzen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "HZ",
+    "name": "Landkreis Harz",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "HÖS",
+    "name": "Landkreis Erlangen-Höchstadt",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "HÜN",
+    "name": "Hünfeld (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "IGB",
+    "name": "Stadt St. Ingbert (Mittelstadt im Saarpfalz-Kreis)",
+    "state": "Saarland",
+    "status": "current"
+  },
+  {
+    "code": "IK",
+    "name": "Ilm-Kreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "IL",
+    "name": "Ilm-Kreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "ILL",
+    "name": "Landkreis Neu-Ulm",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "IN",
+    "name": "Stadt Ingolstadt",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "IS",
+    "name": "kreisfreie Stadt Iserlohn und Kreis Iserlohn (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "IZ",
+    "name": "Kreis Steinburg",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "J",
+    "name": "Stadt Jena",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "JB",
+    "name": "Landkreis Teltow-Fläming",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "JE",
+    "name": "Landkreis Wittenberg",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "JEV",
+    "name": "Jever (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "JL",
+    "name": "Landkreis Jerichower Land",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "JÜL",
+    "name": "Kreis Düren",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "K",
+    "name": "Stadt Köln",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "KA",
+    "name": "Stadt Karlsruhe",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "KAR",
+    "name": "Karlstadt, ab 1974 Main-Spessart (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "KB",
+    "name": "Landkreis Waldeck-Frankenberg",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "KC",
+    "name": "Landkreis Kronach",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "KE",
+    "name": "Stadt Kempten (Allgäu)",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "KEH",
+    "name": "Landkreis Kelheim",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "KEL",
+    "name": "Ortenaukreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "KEM",
+    "name": "Landkreis Bayreuth",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "KF",
+    "name": "Stadt Kaufbeuren",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "KG",
+    "name": "Landkreis Bad Kissingen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "KH",
+    "name": "Landkreis Bad Kreuznach",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "KI",
+    "name": "Stadt Kiel",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "KIB",
+    "name": "Donnersbergkreis",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "KK",
+    "name": "Kreis Viersen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "KL",
+    "name": "Stadt Kaiserslautern",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "KLE",
+    "name": "Kreis Kleve",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "KLZ",
+    "name": "Altmarkkreis Salzwedel",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "KM",
+    "name": "Landkreis Bautzen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "KN",
+    "name": "Landkreis Konstanz ohne die Gemeinde Büsingen am Hochrhein",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "KO",
+    "name": "Stadt Koblenz",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "KR",
+    "name": "Stadt Krefeld",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "KRU",
+    "name": "Landkreis Günzburg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "KS",
+    "name": "Landkreis Kassel und Stadt Kassel",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "KT",
+    "name": "Landkreis Kitzingen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "KU",
+    "name": "Landkreis Kulmbach",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "KUS",
+    "name": "Landkreis Kusel",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "KW",
+    "name": "Landkreis Dahme-Spreewald",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "KY",
+    "name": "Landkreis Ostprignitz-Ruppin",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "KYF",
+    "name": "Kyffhäuserkreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "KÖN",
+    "name": "Landkreis Rhön-Grabfeld",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "KÖT",
+    "name": "Landkreis Anhalt-Bitterfeld",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "KÖZ",
+    "name": "Landkreis Cham",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "KÜN",
+    "name": "Hohenlohekreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "L",
+    "name": "Stadt Leipzig",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "LA",
+    "name": "Stadt Landshut",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "LAN",
+    "name": "Landkreis Dingolfing-Landau",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "LAT",
+    "name": "Lauterbach, ab 1972 Vogelsbergkreis (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "LAU",
+    "name": "Landkreis Nürnberger Land",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "LB",
+    "name": "Landkreis Ludwigsburg",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "LBS",
+    "name": "Saale-Orla-Kreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "LBZ",
+    "name": "Landkreis Ludwigslust-Parchim",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "LC",
+    "name": "Landkreis Dahme-Spreewald",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "LD",
+    "name": "Stadt Landau in der Pfalz",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "LDK",
+    "name": "Lahn-Dill-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "LDS",
+    "name": "Landkreis Dahme-Spreewald",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "LE",
+    "name": "Kreis Lippe",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "LEO",
+    "name": "Landkreis Böblingen",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "LER",
+    "name": "Landkreis Leer",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "LEV",
+    "name": "Stadt Leverkusen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "LF",
+    "name": "Landkreis Altötting",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "LG",
+    "name": "Landkreis Lüneburg",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "LH",
+    "name": "Kreis Coesfeld",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "LI",
+    "name": "Landkreis Lindau (Bodensee)",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "LIB",
+    "name": "Landkreis Elbe-Elster",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "LIF",
+    "name": "Landkreis Lichtenfels",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "LIN",
+    "name": "Lingen (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "LIP",
+    "name": "Kreis Lippe",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "LK",
+    "name": "Kreis Minden-Lübbecke",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "LL",
+    "name": "Landkreis Landsberg am Lech",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "LM",
+    "name": "Landkreis Limburg-Weilburg",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "LN",
+    "name": "Landkreis Dahme-Spreewald",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "LOH",
+    "name": "Lohr am Main (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "LOS",
+    "name": "Landkreis Oder-Spree",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "LP",
+    "name": "Kreis Soest",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "LR",
+    "name": "Ortenaukreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "LRO",
+    "name": "Landkreis Rostock",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "LS",
+    "name": "Lüdenscheid (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "LSA",
+    "name": "Sachsen-Anhalt, Landesregierung, Landtag und Polizei",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "LSN",
+    "name": "Sachsen, Landesregierung und Landtag",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "LSZ",
+    "name": "Unstrut-Hainich-Kreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "LU",
+    "name": "Stadt Ludwigshafen am Rhein",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "LUK",
+    "name": "Landkreis Teltow-Fläming",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "LUP",
+    "name": "Landkreis Ludwigslust-Parchim",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "LWL",
+    "name": "Landkreis Ludwigslust-Parchim",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "LÖ",
+    "name": "Landkreis Lörrach",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "LÖB",
+    "name": "Landkreis Görlitz",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "LÜD",
+    "name": "kreisfreie Stadt Lüdenscheid, ab 1969 Kreis Lüdenscheid (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "LÜN",
+    "name": "Kreis Unna",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "M",
+    "name": "Stadt München",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MA",
+    "name": "Stadt Mannheim",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "MAB",
+    "name": "Erzgebirgskreis",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "MAI",
+    "name": "Landkreis Kelheim",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MAK",
+    "name": "Landkreis Wunsiedel im Fichtelgebirge",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MAL",
+    "name": "Landkreis Landshut",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MAR",
+    "name": "Marktheidenfeld (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "MB",
+    "name": "Landkreis Miesbach",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MC",
+    "name": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "MD",
+    "name": "Stadt Magdeburg",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "ME",
+    "name": "Kreis Mettmann",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "MED",
+    "name": "Kreis Dithmarschen",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "MEG",
+    "name": "Schwalm-Eder-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "MEI",
+    "name": "Landkreis Meißen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "MEK",
+    "name": "Erzgebirgskreis",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "MEL",
+    "name": "Landkreis Osnabrück",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "MEP",
+    "name": "Meppen (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "MER",
+    "name": "Saalekreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "MES",
+    "name": "Meschede, ab 1975 Hochsauerlandkreis (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "MET",
+    "name": "Landkreis Rhön-Grabfeld",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MG",
+    "name": "Stadt Mönchengladbach",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "MGH",
+    "name": "Main-Tauber-Kreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "MGN",
+    "name": "Landkreis Schmalkalden-Meiningen",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "MH",
+    "name": "Stadt Mülheim an der Ruhr",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "MHL",
+    "name": "Unstrut-Hainich-Kreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "MI",
+    "name": "Kreis Minden-Lübbecke",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "MIL",
+    "name": "Landkreis Miltenberg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MK",
+    "name": "Märkischer Kreis",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "MKK",
+    "name": "Main-Kinzig-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "ML",
+    "name": "Landkreis Mansfeld-Südharz",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "MM",
+    "name": "Stadt Memmingen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MN",
+    "name": "Landkreis Unterallgäu",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MO",
+    "name": "Kreis Wesel",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "MOD",
+    "name": "Landkreis Ostallgäu",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MOL",
+    "name": "Landkreis Märkisch-Oderland",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "MON",
+    "name": "Städteregion Aachen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "MOS",
+    "name": "Neckar-Odenwald-Kreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "MQ",
+    "name": "Saalekreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "MR",
+    "name": "Landkreis Marburg-Biedenkopf",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "MS",
+    "name": "Stadt Münster",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "MSE",
+    "name": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "MSH",
+    "name": "Landkreis Mansfeld-Südharz",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "MSP",
+    "name": "Landkreis Main-Spessart",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MST",
+    "name": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "MT",
+    "name": "Montabaur (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "MTK",
+    "name": "Main-Taunus-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "MTL",
+    "name": "Landkreis Leipzig",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "MU",
+    "name": "Landkreis München",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MUC",
+    "name": "Stadt München",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MVL",
+    "name": "Mecklenburg-Vorpommern, Landesregierung, Landtag und Polizei",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "MW",
+    "name": "Landkreis Mittelsachsen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "MY",
+    "name": "Landkreis Mayen-Koblenz",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "MYK",
+    "name": "Landkreis Mayen-Koblenz",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "MZ",
+    "name": "Stadt Mainz",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "MZG",
+    "name": "Landkreis Merzig-Wadern",
+    "state": "Saarland",
+    "status": "current"
+  },
+  {
+    "code": "MÜ",
+    "name": "Landkreis Mühldorf am Inn",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MÜB",
+    "name": "Landkreis Bayreuth",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "MÜL",
+    "name": "Landkreis Breisgau-Hochschwarzwald",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "MÜN",
+    "name": "Münsingen (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "MÜR",
+    "name": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "N",
+    "name": "Stadt Nürnberg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "NAB",
+    "name": "Landkreis Amberg-Sulzbach",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "NAI",
+    "name": "Landkreis Hof",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "NAU",
+    "name": "Landkreis Havelland",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "NB",
+    "name": "Stadt Neubrandenburg (große kreisangehörige Stadt im Landkreis Mecklenburgische Seenplatte)",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "ND",
+    "name": "Landkreis Neuburg-Schrobenhausen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "NDH",
+    "name": "Landkreis Nordhausen",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "NE",
+    "name": "Rhein-Kreis Neuss",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "NEA",
+    "name": "Landkreis Neustadt an der Aisch-Bad Windsheim",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "NEB",
+    "name": "Burgenlandkreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "NEC",
+    "name": "Stadt Coburg und Landkreis Coburg (– Zweckverband Zulassungsstelle Coburg)",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "NEN",
+    "name": "Landkreis Schwandorf",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "NES",
+    "name": "Landkreis Rhön-Grabfeld",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "NEU",
+    "name": "Landkreis Breisgau-Hochschwarzwald",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "NEW",
+    "name": "Landkreis Neustadt an der Waldnaab",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "NF",
+    "name": "Kreis Nordfriesland",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "NH",
+    "name": "Landkreis Sonneberg",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "NI",
+    "name": "Landkreis Nienburg/Weser",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "NIB",
+    "name": "Niebüll (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "NK",
+    "name": "Landkreis Neunkirchen",
+    "state": "Saarland",
+    "status": "current"
+  },
+  {
+    "code": "NL",
+    "name": "Niedersachsen, Landesregierung und Landtag",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "NM",
+    "name": "Landkreis Neumarkt in der Oberpfalz",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "NMB",
+    "name": "Burgenlandkreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "NMS",
+    "name": "Stadt Neumünster",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "NOH",
+    "name": "Landkreis Grafschaft Bentheim",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "NOL",
+    "name": "Landkreis Görlitz",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "NOM",
+    "name": "Landkreis Northeim",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "NOR",
+    "name": "Landkreis Aurich",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "NP",
+    "name": "Landkreis Ostprignitz-Ruppin",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "NR",
+    "name": "Landkreis Neuwied",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "NRW",
+    "name": "Nordrhein-Westfalen, Landesregierung, Landtag und Polizei",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "NRÜ",
+    "name": "Neustadt am Rübenberge (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "NT",
+    "name": "Landkreis Esslingen",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "NU",
+    "name": "Landkreis Neu-Ulm",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "NVP",
+    "name": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "NW",
+    "name": "Stadt Neustadt an der Weinstraße",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "NWM",
+    "name": "Landkreis Nordwestmecklenburg ohne die Stadt Wismar",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "NY",
+    "name": "Landkreis Görlitz",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "NZ",
+    "name": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "NÖ",
+    "name": "Landkreis Donau-Ries",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "OA",
+    "name": "Landkreis Oberallgäu",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "OAL",
+    "name": "Landkreis Ostallgäu",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "OB",
+    "name": "Stadt Oberhausen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "OBB",
+    "name": "Landkreis Miltenberg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "OBG",
+    "name": "Landkreis Stendal",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "OC",
+    "name": "Landkreis Börde",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "OCH",
+    "name": "Landkreis Würzburg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "OD",
+    "name": "Kreis Stormarn",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "OE",
+    "name": "Kreis Olpe",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "OF",
+    "name": "Landkreis Offenbach und Stadt Offenbach am Main",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "OG",
+    "name": "Ortenaukreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "OH",
+    "name": "Kreis Ostholstein",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "OHA",
+    "name": "Landkreis Göttingen ohne die Stadt Göttingen",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "OHV",
+    "name": "Landkreis Oberhavel",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "OHZ",
+    "name": "Landkreis Osterholz",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "OK",
+    "name": "Landkreis Börde",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "OL",
+    "name": "Stadt Oldenburg",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "OLD",
+    "name": "Oldenburg in Holstein (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "OP",
+    "name": "Stadt Leverkusen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "OPR",
+    "name": "Landkreis Ostprignitz-Ruppin",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "OR",
+    "name": "Oranienburg (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "OS",
+    "name": "Stadt Osnabrück",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "OSL",
+    "name": "Landkreis Oberspreewald-Lausitz",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "OTT",
+    "name": "Otterndorf (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "OTW",
+    "name": "Landkreis Neunkirchen",
+    "state": "Saarland",
+    "status": "current"
+  },
+  {
+    "code": "OVI",
+    "name": "Landkreis Schwandorf",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "OVL",
+    "name": "Vogtlandkreis",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "OVP",
+    "name": "Ostvorpommern (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "OZ",
+    "name": "Landkreis Nordsachsen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "P",
+    "name": "Stadt Potsdam",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "PA",
+    "name": "Stadt Passau",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "PAF",
+    "name": "Landkreis Pfaffenhofen an der Ilm",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "PAN",
+    "name": "Landkreis Rottal-Inn",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "PAR",
+    "name": "Landkreis Kelheim",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "PB",
+    "name": "Kreis Paderborn",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "PCH",
+    "name": "Landkreis Ludwigslust-Parchim",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "PE",
+    "name": "Landkreis Peine",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "PEG",
+    "name": "Landkreis Bayreuth",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "PER",
+    "name": "Perleberg (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "PF",
+    "name": "Stadt Pforzheim",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "PI",
+    "name": "Kreis Pinneberg",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "PIR",
+    "name": "Landkreis Sächsische Schweiz-Osterzgebirge",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "PK",
+    "name": "Pritzwalk (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "PL",
+    "name": "Vogtlandkreis",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "PLÖ",
+    "name": "Kreis Plön",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "PM",
+    "name": "Landkreis Potsdam-Mittelmark",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "PN",
+    "name": "Saale-Orla-Kreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "PR",
+    "name": "Landkreis Prignitz",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "PRÜ",
+    "name": "Eifelkreis Bitburg-Prüm",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "PS",
+    "name": "Stadt Pirmasens",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "PW",
+    "name": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "PZ",
+    "name": "Landkreis Uckermark",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "QFT",
+    "name": "Saalekreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "QLB",
+    "name": "Landkreis Harz",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "R",
+    "name": "Stadt Regensburg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "RA",
+    "name": "Landkreis Rastatt",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "RC",
+    "name": "Vogtlandkreis",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "RD",
+    "name": "Kreis Rendsburg-Eckernförde",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "RDG",
+    "name": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "RE",
+    "name": "Kreis Recklinghausen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "REG",
+    "name": "Landkreis Regen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "REH",
+    "name": "Landkreis Hof",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "REI",
+    "name": "Landkreis Berchtesgadener Land",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "RG",
+    "name": "Landkreis Meißen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "RH",
+    "name": "Landkreis Roth",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "RI",
+    "name": "Landkreis Schaumburg",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "RID",
+    "name": "Landkreis Kelheim",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "RIE",
+    "name": "Landkreis Meißen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "RL",
+    "name": "Landkreis Mittelsachsen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "RM",
+    "name": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "RN",
+    "name": "Landkreis Havelland",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "RO",
+    "name": "Stadt Rosenheim",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "ROD",
+    "name": "Landkreis Cham",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "ROF",
+    "name": "Landkreis Hersfeld-Rotenburg",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "ROH",
+    "name": "Rotenburg in Hannover (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "ROK",
+    "name": "Donnersbergkreis",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "ROL",
+    "name": "Landkreis Kelheim",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "ROS",
+    "name": "Landkreis Rostock",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "ROT",
+    "name": "Landkreis Ansbach",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "ROW",
+    "name": "Landkreis Rotenburg (Wümme)",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "RP",
+    "name": "Rhein-Pfalz-Kreis",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "RPL",
+    "name": "Rheinland-Pfalz, Landesregierung, Landtag und Polizei",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "RS",
+    "name": "Stadt Remscheid",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "RSL",
+    "name": "Stadt Dessau-Roßlau",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "RT",
+    "name": "Landkreis Reutlingen",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "RU",
+    "name": "Landkreis Saalfeld-Rudolstadt",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "RV",
+    "name": "Landkreis Ravensburg",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "RW",
+    "name": "Landkreis Rottweil",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "RWL",
+    "name": "Rheinland, Westfalen, Landesregierung und Landtag (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "RY",
+    "name": "kreisfreie Stadt Rheydt (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "RZ",
+    "name": "Kreis Herzogtum Lauenburg",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "RÜD",
+    "name": "Rheingau-Taunus-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "RÜG",
+    "name": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "S",
+    "name": "Stadt Stuttgart",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "SAB",
+    "name": "Landkreis Trier-Saarburg",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "SAD",
+    "name": "Landkreis Schwandorf",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "SAL",
+    "name": "Saarland, Landesregierung, Landtag und Polizei",
+    "state": "Saarland",
+    "status": "current"
+  },
+  {
+    "code": "SAN",
+    "name": "Landkreis Hof",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "SAW",
+    "name": "Altmarkkreis Salzwedel",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "SB",
+    "name": "Regionalverband Saarbrücken ohne die Stadt Völklingen",
+    "state": "Saarland",
+    "status": "current"
+  },
+  {
+    "code": "SBG",
+    "name": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "SBK",
+    "name": "Salzlandkreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "SC",
+    "name": "Stadt Schwabach",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "SCZ",
+    "name": "Saale-Orla-Kreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "SDH",
+    "name": "Kyffhäuserkreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "SDL",
+    "name": "Landkreis Stendal",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "SDT",
+    "name": "Landkreis Uckermark",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "SE",
+    "name": "Kreis Segeberg",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "SEB",
+    "name": "Landkreis Sächsische Schweiz-Osterzgebirge",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "SEE",
+    "name": "Landkreis Märkisch-Oderland",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "SEF",
+    "name": "Landkreis Neustadt an der Aisch-Bad Windsheim",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "SEL",
+    "name": "Landkreis Wunsiedel im Fichtelgebirge",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "SF",
+    "name": "Sonthofen, ab 1972 Oberallgäu (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "SFA",
+    "name": "Soltau-Fallingbostel (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "SFB",
+    "name": "Landkreis Oberspreewald-Lausitz",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "SFT",
+    "name": "Salzlandkreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "SG",
+    "name": "Stadt Solingen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "SGH",
+    "name": "Landkreis Mansfeld-Südharz",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "SH",
+    "name": "Schleswig-Holstein, Landesregierung, Landtag und Polizei",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "SHA",
+    "name": "Landkreis Schwäbisch Hall",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "SHG",
+    "name": "Landkreis Schaumburg",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "SHK",
+    "name": "Saale-Holzland-Kreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "SHL",
+    "name": "Stadt Suhl",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "SI",
+    "name": "Kreis Siegen-Wittgenstein",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "SIG",
+    "name": "Landkreis Sigmaringen",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "SIM",
+    "name": "Rhein-Hunsrück-Kreis",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "SK",
+    "name": "Saalekreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "SL",
+    "name": "Kreis Schleswig-Flensburg",
+    "state": "Schleswig-Holstein",
+    "status": "current"
+  },
+  {
+    "code": "SLE",
+    "name": "Kreis Düren",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "SLF",
+    "name": "Landkreis Saalfeld-Rudolstadt",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "SLG",
+    "name": "Landkreis Ravensburg",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "SLK",
+    "name": "Salzlandkreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "SLN",
+    "name": "Landkreis Altenburger Land",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "SLS",
+    "name": "Landkreis Saarlouis",
+    "state": "Saarland",
+    "status": "current"
+  },
+  {
+    "code": "SLZ",
+    "name": "Wartburgkreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "SLÜ",
+    "name": "Main-Kinzig-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "SM",
+    "name": "Landkreis Schmalkalden-Meiningen",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "SMÜ",
+    "name": "Landkreis Augsburg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "SN",
+    "name": "Stadt Schwerin",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "SNH",
+    "name": "Rhein-Neckar-Kreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "SO",
+    "name": "Kreis Soest",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "SOB",
+    "name": "Landkreis Neuburg-Schrobenhausen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "SOG",
+    "name": "Landkreis Weilheim-Schongau",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "SOK",
+    "name": "Saale-Orla-Kreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "SOL",
+    "name": "Soltau (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "SON",
+    "name": "Landkreis Sonneberg",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "SP",
+    "name": "Stadt Speyer",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "SPB",
+    "name": "Landkreis Spree-Neiße",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "SPN",
+    "name": "Landkreis Spree-Neiße",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "SPR",
+    "name": "Springe (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "SR",
+    "name": "Landkreis Straubing-Bogen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "SRB",
+    "name": "Landkreis Märkisch-Oderland",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "SRO",
+    "name": "Saale-Holzland-Kreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "ST",
+    "name": "Kreis Steinfurt",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "STA",
+    "name": "Landkreis Starnberg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "STB",
+    "name": "Landkreis Ludwigslust-Parchim",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "STD",
+    "name": "Landkreis Stade",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "STE",
+    "name": "Landkreis Lichtenfels",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "STH",
+    "name": "Stadthagen (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "STL",
+    "name": "Erzgebirgskreis",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "STO",
+    "name": "Landkreis Konstanz",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "SU",
+    "name": "Rhein-Sieg-Kreis",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "SUL",
+    "name": "Landkreis Amberg-Sulzbach",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "SW",
+    "name": "Stadt Schweinfurt",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "SWA",
+    "name": "Rheingau-Taunus-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "SY",
+    "name": "Landkreis Diepholz",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "SZ",
+    "name": "Stadt Salzgitter",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "SZB",
+    "name": "Erzgebirgskreis",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "SÄK",
+    "name": "Landkreis Waldshut",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "SÖM",
+    "name": "Landkreis Sömmerda",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "SÜW",
+    "name": "Landkreis Südliche Weinstraße",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "TBB",
+    "name": "Main-Tauber-Kreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "TDO",
+    "name": "Landkreis Nordsachsen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "TE",
+    "name": "Kreis Steinfurt",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "TET",
+    "name": "Landkreis Rostock",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "TF",
+    "name": "Landkreis Teltow-Fläming",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "TG",
+    "name": "Landkreis Nordsachsen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "THL",
+    "name": "Thüringen, Landesregierung, Landtag und Polizei",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "THW",
+    "name": "Bundesanstalt Technisches Hilfswerk",
+    "state": "bundesweit",
+    "status": "current"
+  },
+  {
+    "code": "TIR",
+    "name": "Landkreis Tirschenreuth",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "TO",
+    "name": "Landkreis Nordsachsen",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "TP",
+    "name": "Landkreis Uckermark",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "TR",
+    "name": "Landkreis Trier-Saarburg und Stadt Trier",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "TS",
+    "name": "Landkreis Traunstein",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "TT",
+    "name": "Bodenseekreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "TUT",
+    "name": "Landkreis Tuttlingen",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "TÖL",
+    "name": "Landkreis Bad Tölz-Wolfratshausen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "TÖN",
+    "name": "Tönning (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "TÜ",
+    "name": "Landkreis Tübingen",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "UE",
+    "name": "Landkreis Uelzen",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "UEM",
+    "name": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "UER",
+    "name": "Uecker-Randow (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "UFF",
+    "name": "Landkreis Neustadt an der Aisch-Bad Windsheim",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "UH",
+    "name": "Unstrut-Hainich-Kreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "UL",
+    "name": "Stadt Ulm",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "UM",
+    "name": "Landkreis Uckermark",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "UN",
+    "name": "Kreis Unna",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "USI",
+    "name": "Hochtaunuskreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "V",
+    "name": "Vogtlandkreis",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "VAI",
+    "name": "Landkreis Ludwigsburg",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "VB",
+    "name": "Vogelsbergkreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "VEC",
+    "name": "Landkreis Vechta",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "VER",
+    "name": "Landkreis Verden",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "VG",
+    "name": "Landkreis Vorpommern-Greifswald",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "VIB",
+    "name": "Landkreis Landshut",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "VIE",
+    "name": "Kreis Viersen",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "VIT",
+    "name": "Landkreis Regen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "VK",
+    "name": "Stadt Völklingen (Mittelstadt im Regionalverband Saarbrücken)",
+    "state": "Saarland",
+    "status": "current"
+  },
+  {
+    "code": "VL",
+    "name": "Villingen (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "VOF",
+    "name": "Vilshofen (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "VOH",
+    "name": "Landkreis Neustadt an der Waldnaab",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "VR",
+    "name": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "VS",
+    "name": "Schwarzwald-Baar-Kreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "W",
+    "name": "Stadt Wuppertal",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "WA",
+    "name": "Landkreis Waldeck-Frankenberg",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "WAF",
+    "name": "Kreis Warendorf",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "WAK",
+    "name": "Wartburgkreis",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "WAN",
+    "name": "Stadt Herne",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "WAR",
+    "name": "Kreis Höxter",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "WAT",
+    "name": "Stadt Bochum",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "WB",
+    "name": "Landkreis Wittenberg",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "WBS",
+    "name": "Landkreis Eichsfeld",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "WD",
+    "name": "Wiedenbrück (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "WDA",
+    "name": "Landkreis Zwickau",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "WE",
+    "name": "Stadt Weimar",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "WEB",
+    "name": "Westerburg (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "WEG",
+    "name": "Wegscheid (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "WEL",
+    "name": "Landkreis Limburg-Weilburg",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "WEM",
+    "name": "Wesermünde (Altkennzeichen)",
+    "state": "",
+    "status": "alt"
+  },
+  {
+    "code": "WEN",
+    "name": "Stadt Weiden in der Oberpfalz",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "WER",
+    "name": "Landkreis Augsburg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "WES",
+    "name": "Kreis Wesel",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "WF",
+    "name": "Landkreis Wolfenbüttel",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "WG",
+    "name": "Landkreis Ravensburg",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "WHV",
+    "name": "Stadt Wilhelmshaven",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "WI",
+    "name": "Stadt Wiesbaden",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "WIL",
+    "name": "Landkreis Bernkastel-Wittlich",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "WIS",
+    "name": "Landkreis Nordwestmecklenburg ohne die Stadt Wismar",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "WIT",
+    "name": "Ennepe-Ruhr-Kreis",
+    "state": "Nordrhein-Westfalen",
+    "status": "current"
+  },
+  {
+    "code": "WIZ",
+    "name": "Werra-Meißner-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "WK",
+    "name": "Landkreis Ostprignitz-Ruppin",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "WL",
+    "name": "Landkreis Harburg",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "WLG",
+    "name": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "WM",
+    "name": "Landkreis Weilheim-Schongau",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "WMS",
+    "name": "Landkreis Börde",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "WN",
+    "name": "Rems-Murr-Kreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "WND",
+    "name": "Landkreis St. Wendel",
+    "state": "Saarland",
+    "status": "current"
+  },
+  {
+    "code": "WO",
+    "name": "Stadt Worms",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "WOB",
+    "name": "Stadt Wolfsburg",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "WOH",
+    "name": "Landkreis Kassel",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "WOL",
+    "name": "Landkreis Freudenstadt",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "WOR",
+    "name": "Landkreis Bad Tölz-Wolfratshausen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "WOS",
+    "name": "Landkreis Freyung-Grafenau",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "WR",
+    "name": "Landkreis Harz",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "WRN",
+    "name": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg",
+    "state": "Mecklenburg-Vorpommern",
+    "status": "current"
+  },
+  {
+    "code": "WS",
+    "name": "Landkreis Mühldorf a.Inn",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "WSF",
+    "name": "Burgenlandkreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "WST",
+    "name": "Landkreis Ammerland",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "WSW",
+    "name": "Landkreis Görlitz",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "WT",
+    "name": "Landkreis Waldshut",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "WTL",
+    "name": "Landkreis Osnabrück",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "WTM",
+    "name": "Landkreis Wittmund",
+    "state": "Niedersachsen",
+    "status": "current"
+  },
+  {
+    "code": "WUG",
+    "name": "Landkreis Weißenburg-Gunzenhausen",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "WUN",
+    "name": "Landkreis Wunsiedel im Fichtelgebirge",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "WUR",
+    "name": "Landkreis Leipzig",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "WW",
+    "name": "Westerwaldkreis",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "WZ",
+    "name": "Lahn-Dill-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "WZL",
+    "name": "Landkreis Börde",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "WÜ",
+    "name": "Stadt Würzburg",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "WÜM",
+    "name": "Landkreis Cham",
+    "state": "Bayern",
+    "status": "current"
+  },
+  {
+    "code": "X",
+    "name": "Internationale Hauptquartiere (NATO)",
+    "state": "bundesweit",
+    "status": "current"
+  },
+  {
+    "code": "Y",
+    "name": "Bundeswehr",
+    "state": "bundesweit",
+    "status": "current"
+  },
+  {
+    "code": "Z",
+    "name": "Landkreis Zwickau",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "ZE",
+    "name": "Landkreis Anhalt-Bitterfeld",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "ZEL",
+    "name": "Landkreis Cochem-Zell",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "ZI",
+    "name": "Landkreis Görlitz",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "ZIG",
+    "name": "Schwalm-Eder-Kreis",
+    "state": "Hessen",
+    "status": "current"
+  },
+  {
+    "code": "ZP",
+    "name": "Erzgebirgskreis",
+    "state": "Sachsen",
+    "status": "current"
+  },
+  {
+    "code": "ZR",
+    "name": "Landkreis Greiz",
+    "state": "Thüringen",
+    "status": "current"
+  },
+  {
+    "code": "ZS",
+    "name": "Landkreis Teltow-Fläming",
+    "state": "Brandenburg",
+    "status": "current"
+  },
+  {
+    "code": "ZW",
+    "name": "Stadt Zweibrücken",
+    "state": "Rheinland-Pfalz",
+    "status": "current"
+  },
+  {
+    "code": "ZZ",
+    "name": "Burgenlandkreis",
+    "state": "Sachsen-Anhalt",
+    "status": "current"
+  },
+  {
+    "code": "ÖHR",
+    "name": "Hohenlohekreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  },
+  {
+    "code": "ÜB",
+    "name": "Bodenseekreis",
+    "state": "Baden-Württemberg",
+    "status": "current"
+  }
+]
